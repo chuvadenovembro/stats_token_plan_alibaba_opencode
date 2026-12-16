@@ -3,9 +3,11 @@
 ## O que é
 
 Exemplo no rodapé
+
 <img width="821" height="153" alt="rodape" src="https://github.com/user-attachments/assets/18606a2c-32e3-4fc5-adb5-84b377a3cb87" />
 
 Exemplo na barra lateral
+
 <img width="337" height="333" alt="lateral" src="https://github.com/user-attachments/assets/f5114773-059e-455a-bd26-62aac933dae2" />
 
 Plugin do OpenCode v2 para acompanhar o consumo do **Alibaba Cloud Token
